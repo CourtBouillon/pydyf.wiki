@@ -28,7 +28,7 @@ x rel_line_to (line_to)
   scale  
   set_antialias  
   set_dash  
-  set_fill_rule  
+\+ set_fill_rule  
   set_line_width  
   set_source  
   set_source_rgba  
