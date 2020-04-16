@@ -25,20 +25,17 @@
 - rel_line_to (line_to)
 - rotate (transform)
 - scale (transform)
+- set_antialias (only for hinting)
 - translate (transform)
 - user_to_device (only for hinting)
 - user_to_device_distance (only for hinting)
 
 ## To do
 
-- get_source
-- paint
-- paint_with_alpha
-- pop_group_to_source
-- push_group
-- set_antialias
-- set_source
-- set_source_rgba
-- set_source_surface
-- tag_begin
-- tag_end
+- paint / paint_with_alpha (for raster images and SVG)
+- push_group / pop_group_to_source (for stack opacity)
+- set_filter / get_source (for image rendering)
+- set_source (for patterns)
+- set_source_rgba (missing alpha part)
+- set_source_surface (for raster images and SVG)
+- tag_begin / tag_end (for links and anchors)
