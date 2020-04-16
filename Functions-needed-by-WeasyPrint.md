@@ -11,6 +11,7 @@
 - set_dash
 - set_fill_rule
 - set_line_width
+- set_source_rgba
 - stroke
 - transform
 
@@ -36,6 +37,5 @@
 - push_group / pop_group_to_source (for stack opacity)
 - set_filter / get_source (for image rendering)
 - set_source (for patterns)
-- set_source_rgba (missing alpha part)
 - set_source_surface (for raster images and SVG)
 - tag_begin / tag_end (for links and anchors)
