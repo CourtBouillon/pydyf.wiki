@@ -8,7 +8,9 @@
 - rectangle
 - restore
 - save
+- set_dash
 - set_fill_rule
+- set_line_width
 - stroke
 
 ## Useless
@@ -34,8 +36,6 @@
 - pop_group_to_source
 - push_group
 - set_antialias
-- set_dash
-- set_line_width
 - set_source
 - set_source_rgba
 - set_source_surface
