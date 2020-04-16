@@ -12,6 +12,7 @@
 - set_fill_rule
 - set_line_width
 - stroke
+- transform
 
 ## Useless
 
@@ -41,4 +42,3 @@
 - set_source_surface
 - tag_begin
 - tag_end
-- transform
