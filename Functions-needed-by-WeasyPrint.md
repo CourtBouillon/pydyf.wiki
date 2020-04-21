@@ -14,6 +14,8 @@
 - set_source_rgba
 - stroke
 - transform
+- tag_begin
+- tag_end
 
 ## Useless
 
@@ -38,4 +40,3 @@
 - set_filter / get_source (for image rendering)
 - set_source (for patterns)
 - set_source_surface (for raster images and SVG)
-- tag_begin / tag_end (for links and anchors)
