@@ -51,7 +51,8 @@ endcodespacerange
 <20> <0020>
 endbfchar
 endcmap
-CMapName currentdict /CMap defineresource pop %
+                                      % ?
+CMapName currentdict /CMap defineresource pop
 end
 end
 ```
