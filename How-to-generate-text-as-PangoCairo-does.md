@@ -60,8 +60,8 @@ end
 ```
 1 0 0 -1 0 841 cm                % Transformation matrix inverting Y axis
 q
-q /Pattern cs /p6 scn /a0 gs     % ?
-0 0 595 841 re f                 % Rectangle?
+q /Pattern cs /p6 scn /a0 gs     % *Useless*
+0 0 595 841 re f                 % *Useless*
 Q
 0 0 0 rg /a0 gs                  % Color and alpha of text
 BT                               % Begin text
