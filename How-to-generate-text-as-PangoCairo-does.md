@@ -60,9 +60,9 @@ end
 1 0 0 -1 0 841 cm                % ?
 q                                %
 q /Pattern cs /p6 scn /a0 gs     % ?
-0 0 595 841 re f                 % Rectangle ?
+0 0 595 841 re f                 % Rectangle?
 Q                                %
-0 0 0 rg /a0 gs                  % Color ?
+0 0 0 rg /a0 gs                  % Color?
 BT                               % Begin text
 12 0 0 -12 62.25 72.945312 Tm    % ?
 /f-0-0 1 Tf                      % ?
