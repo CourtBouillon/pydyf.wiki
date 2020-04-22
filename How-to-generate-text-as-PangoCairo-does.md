@@ -4,14 +4,14 @@ Samples (displaying "abc"):
 << /Type /FontDescriptor              % Font metadata
    /FontName /HHTMVW+LiberationSerif  % Font ID
    /FontFamily (Liberation Serif)     % Font name
-   /Flags 32                          % ?
-   /FontBBox [ -543 -303 1278 981 ]   % ?
+   /Flags 32                          % Flags describing font properties (serif, italic, all caps…)
+   /FontBBox [ -543 -303 1278 981 ]   % Maximum bounding box of characters
    /ItalicAngle 0                     % Angle for italic characters
    /Ascent 891                        % Font ascent size
    /Descent -216                      % Font descent size
    /CapHeight 981                     % Font caps height
-   /StemV 80                          % ?
-   /StemH 80                          % ?
+   /StemV 80                          % Dominant vertical stem thickness
+   /StemH 80                          % Dominant horizontal stem thickness
    /FontFile2 15 0 R                  % PDF reference to font stream
 >>
 ```
@@ -62,7 +62,7 @@ q                                %
 q /Pattern cs /p6 scn /a0 gs     % ?
 0 0 595 841 re f                 % Rectangle?
 Q                                %
-0 0 0 rg /a0 gs                  % Color?
+0 0 0 rg /a0 gs                  % Color and alpha of text
 BT                               % Begin text
 12 0 0 -12 62.25 72.945312 Tm    % ?
 /f-0-0 1 Tf                      % ?
