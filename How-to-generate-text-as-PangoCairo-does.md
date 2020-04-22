@@ -24,8 +24,8 @@ Samples (displaying "abc"):
    /LastChar 99                       % Last character codepoint
    /FontDescriptor 19 0 R             % PDF reference to font descriptor
    /Encoding /WinAnsiEncoding         % Encoding used for codepoints
-   /Widths [ 250 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 443 500 443 ]
                                       % Characters widths
+   /Widths [ 250 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 443 500 443 ]
     /ToUnicode 17 0 R                 % PDF reference to character mapping between font encoding and Unicode
 >>
 ```
