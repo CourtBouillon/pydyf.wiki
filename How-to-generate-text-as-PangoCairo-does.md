@@ -31,27 +31,27 @@ Samples (displaying "abc"):
 ```
 
 ```
-/CIDInit /ProcSet findresource begin  % character mapping between font encoding and Unicode
+/CIDInit /ProcSet findresource begin  % Character mapping between font encoding and Unicode
 12 dict begin                         % ?
 begincmap
-/CIDSystemInfo                        % ?
-<< /Registry (Adobe)                  % ?
-   /Ordering (UCS)                    % ?
-   /Supplement 0                      % ?
+/CIDSystemInfo                        % Character identifier font info
+<< /Registry (Adobe)                  % Registry intentifier (Always Adobe?)
+   /Ordering (UCS)                    % Character collection name (Always UCS?)
+   /Supplement 0                      % Supplement number (Always 0?)
 >> def
-/CMapName /Adobe-Identity-UCS def     % ?
-/CMapType 2 def                       % ?
-1 begincodespacerange                 % ?
+/CMapName /Adobe-Identity-UCS def     % Name of the mapping
+/CMapType 2 def                       % Font type?
+1 begincodespacerange                 % 1 range
 <00> <ff>                             % Codepoints range (0 to ff)
 endcodespacerange
-4 beginbfchar                         %
+4 beginbfchar                         % 4 characters
 <61> <0061>                           % Mapping between font codepoints and Unicode codepoints
 <62> <0062>
 <63> <0063>
 <20> <0020>
 endbfchar
 endcmap
-                                      % ?
+                                      % ? (Always this line?)
 CMapName currentdict /CMap defineresource pop
 end
 end
