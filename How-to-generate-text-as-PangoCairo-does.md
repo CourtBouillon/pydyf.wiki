@@ -57,7 +57,7 @@ end
 ```
 
 ```
-1 0 0 -1 0 841 cm                % ?
+1 0 0 -1 0 841 cm                % Transformation matrix inverting Y axis
 q                                %
 q /Pattern cs /p6 scn /a0 gs     % ?
 0 0 595 841 re f                 % Rectangle?
@@ -66,7 +66,7 @@ Q                                %
 BT                               % Begin text
 12 0 0 -12 62.25 72.945312 Tm    % ?
 /f-0-0 1 Tf                      % ?
-[(a)6(bc)7( )]TJ                 % letters + kerning
+[(a)6(bc)7( )]TJ                 % Letters + kerning
 ET                               % End text
 Q                                %
 ```
