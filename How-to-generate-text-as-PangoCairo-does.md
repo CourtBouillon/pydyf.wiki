@@ -66,7 +66,7 @@ Q
 0 0 0 rg /a0 gs                  % Color and alpha of text
 BT                               % Begin text
 12 0 0 -12 62.25 72.945312 Tm    % ?
-/f-0-0 1 Tf                      % ?
+/f-0-0 1 Tf                      % Font name and scale
 [(a)6(bc)7( )]TJ                 % Letters + kerning
 ET                               % End text
 Q
