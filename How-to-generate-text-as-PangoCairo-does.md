@@ -80,6 +80,15 @@ Q
 stream
 …                                % TrueType Font
 endstream
-
+```
 
 In WeasyPrint we have a [PangoLayoutLine](https://developer.gnome.org/pango/stable/pango-Layout-Objects.html#PangoLayoutLine-struct).
+
+Get informations from PangoLayoutLine:  
+* Font: PangoLayoutLine (runs) > [PangoGlyphItem](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphItem-struct) (item) > [PangoItem](https://developer.gnome.org/pango/stable/pango-Text-Processing.html#PangoItem-struct) (analysis) > [PangoAnalysis](https://developer.gnome.org/pango/stable/pango-Text-Processing.html#PangoAnalysis): [PangoFont](https://developer.gnome.org/pango/stable/pango-Fonts.html#PangoFont)
+* Glyph: PangoLayoutLine (runs) > [PangoGlyphItem](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphItem-struct) (glyphs) > [PangoGlyphString](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphString-struct) (glyphs) > [PangoGlyphInfo](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphInfo) (glyph): [PangoGlyph](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyph)
+* Info about glyph: PangoLayoutLine (runs) > [PangoGlyphItem](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphItem-struct) (glyphs) > [PangoGlyphString](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphString-struct) (glyphs) > [PangoGlyphInfo](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphInfo)  (geometry) > [PangoGlyphGeometry](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphGeometry): width, x_offset, y_offset
+* Font family: [pango_font_describe(PangoFont)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-describe) gives a PangoFontDescription, [pango_font_description_get_family(PangoFontDescription)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-description-get-family)
+* Metrics: [pango_font_get_metrics(PangoFont)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-get-metrics)
+* Ascent: [pango_font_metrics_get_ascent(PangoMetrics)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-metrics-get-ascent)
+* Descent: [pango_font_metrics_get_descent(PangoMetrics)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-metrics-get-descent)
