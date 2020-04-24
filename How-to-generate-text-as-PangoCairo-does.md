@@ -72,4 +72,14 @@ ET                               % End text
 Q
 ```
 
+```
+<< /Length 8 0 R                 % Size of encoded data
+   /Filter /FlateDecode          % Encoding format (zip)
+   /Length1 5180                 % Size of decoded data
+>>
+stream
+…                                % TrueType Font
+endstream
+
+
 In WeasyPrint we have a [PangoLayoutLine](https://developer.gnome.org/pango/stable/pango-Layout-Objects.html#PangoLayoutLine-struct).
