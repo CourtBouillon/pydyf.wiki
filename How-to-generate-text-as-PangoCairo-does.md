@@ -92,3 +92,6 @@ Get informations from PangoLayoutLine:
 * Metrics: [pango_font_get_metrics(PangoFont)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-get-metrics)
 * Ascent: [pango_font_metrics_get_ascent(PangoMetrics)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-metrics-get-ascent)
 * Descent: [pango_font_metrics_get_descent(PangoMetrics)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-metrics-get-descent)
+* hb_font: [pango_font_get_hb_font(PangoFont)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-get-hb-font)
+
+Get subset font from hb_font: see [hb-subset](https://github.com/harfbuzz/harfbuzz/blob/master/util/hb-subset.cc)
