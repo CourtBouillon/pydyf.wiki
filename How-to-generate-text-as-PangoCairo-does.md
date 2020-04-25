@@ -1,4 +1,4 @@
-Samples (displaying "abc"):
+## Samples
 
 ```
 << /Type /FontDescriptor              % Font metadata
@@ -82,6 +82,8 @@ stream
 endstream
 ```
 
+## Where to find information
+
 In WeasyPrint we have a [PangoLayoutLine](https://developer.gnome.org/pango/stable/pango-Layout-Objects.html#PangoLayoutLine-struct).
 
 Get informations from PangoLayoutLine:  
@@ -97,7 +99,8 @@ Get informations from PangoLayoutLine:
 
 Get subset font from hb_font: see [hb-subset](https://github.com/harfbuzz/harfbuzz/blob/master/util/hb-subset.cc)
 
-Needed data:
+## Needed data
+
 - Font type
 - Font ID
 - Font name
