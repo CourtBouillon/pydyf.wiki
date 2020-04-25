@@ -96,3 +96,26 @@ Get informations from PangoLayoutLine:
 * Glyph width: [pango_glyph_string_get_width(PangoGlyphString)](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#pango-glyph-string-get-width)
 
 Get subset font from hb_font: see [hb-subset](https://github.com/harfbuzz/harfbuzz/blob/master/util/hb-subset.cc)
+
+Needed data:
+- Font type
+- Font ID
+- Font name
+- Flags describing font properties (serif, italic, all caps…)
+- Maximum bounding box of characters
+- Angle for italic characters
+- Font ascent size
+- Font descent size
+- Font caps height
+- Dominant vertical stem thickness
+- Dominant horizontal stem thickness
+- First character codepoint
+- Last character codepoint
+- Encoding used for codepoints
+- Characters widths
+- Codepoints ranges
+- Mapping between font codepoints and Unicode codepoints
+- Text glyphes
+- Kerning values
+- Text position
+- Font data
