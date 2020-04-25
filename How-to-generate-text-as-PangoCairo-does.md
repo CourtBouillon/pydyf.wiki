@@ -101,24 +101,24 @@ Get subset font from hb_font: see [hb-subset](https://github.com/harfbuzz/harfbu
 
 ## Needed data
 
-- Font type
-- Font ID
-- Font name
-- Flags describing font properties (serif, italic, all caps…)
-- Maximum bounding box of characters
-- Angle for italic characters
-- Font ascent size
-- Font descent size
-- Font caps height
-- Dominant vertical stem thickness
-- Dominant horizontal stem thickness
-- First character codepoint
-- Last character codepoint
-- Encoding used for codepoints
-- Characters widths
-- Codepoints ranges
-- Mapping between font codepoints and Unicode codepoints
-- Text glyphes
-- Kerning values
-- Text position
-- Font
+- [ ] Font type
+- [ ] Font ID
+- [ ] Font name
+- [ ] Flags describing font properties (serif, italic, all caps…)
+- [ ] Maximum bounding box of characters
+- [ ] Angle for italic characters
+- [ ] Font ascent size
+- [ ] Font descent size
+- [ ] Font caps height
+- [ ] Dominant vertical stem thickness
+- [ ] Dominant horizontal stem thickness
+- [ ] First character codepoint
+- [ ] Last character codepoint
+- [ ] Encoding used for codepoints
+- [ ] Characters widths
+- [ ] Codepoints ranges
+- [ ] Mapping between font codepoints and Unicode codepoints
+- [ ] Text glyphes
+- [ ] Kerning values
+- [ ] Text position
+- [x] Font (see WeasyPrint, can be minified with hb-subset)
