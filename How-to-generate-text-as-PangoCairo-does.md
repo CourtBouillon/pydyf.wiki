@@ -103,22 +103,22 @@ Get subset font from hb_font: see [hb-subset](https://github.com/harfbuzz/harfbu
 
 - [ ] Font type
 - [ ] Font ID
-- [ ] Font name
+- [x] Font family name: [pango_font_describe(PangoFont)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-describe) gives a PangoFontDescription, [pango_font_description_get_family(PangoFontDescription)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-description-get-family)
 - [ ] Flags describing font properties (serif, italic, all caps…)
 - [ ] Maximum bounding box of characters
 - [ ] Angle for italic characters
-- [ ] Font ascent size
-- [ ] Font descent size
+- [x] Font ascent size: [pango_font_metrics_get_ascent(PangoMetrics)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-metrics-get-ascent)
+- [x] Font descent size: [pango_font_metrics_get_descent(PangoMetrics)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-metrics-get-descent)
 - [ ] Font caps height
 - [ ] Dominant vertical stem thickness
 - [ ] Dominant horizontal stem thickness
 - [ ] First character codepoint
 - [ ] Last character codepoint
 - [ ] Encoding used for codepoints
-- [ ] Characters widths
+- [x] Characters widths: [pango_glyph_string_get_width(PangoGlyphString)](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#pango-glyph-string-get-width)
 - [ ] Codepoints ranges
 - [ ] Mapping between font codepoints and Unicode codepoints
-- [ ] Text glyphes
+- [x] Text glyphes: PangoLayoutLine (runs) > [PangoGlyphItem](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphItem-struct) (glyphs) > [PangoGlyphString](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphString-struct) (glyphs) > [PangoGlyphInfo](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphInfo) (glyph): [PangoGlyph](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyph)
 - [ ] Kerning values
 - [ ] Text position
 - [x] Font (see WeasyPrint, can be minified with hb-subset)
