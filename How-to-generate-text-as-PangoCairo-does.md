@@ -121,4 +121,4 @@ Get subset font from hb_font: see [hb-subset](https://github.com/harfbuzz/harfbu
 - Text glyphes
 - Kerning values
 - Text position
-- Font data
+- Font
