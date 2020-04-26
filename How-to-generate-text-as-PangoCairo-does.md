@@ -115,10 +115,10 @@ Get subset font from hb_font: see [hb-subset](https://github.com/harfbuzz/harfbu
 - [ ] First character codepoint
 - [ ] Last character codepoint
 - [ ] Encoding used for codepoints
-- [x] Characters widths in font: [pango.pango_font_get_glyph_extents](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-get-glyph-extents)
+- [x] Glyph widths in font: logical rectangle width from [pango.pango_font_get_glyph_extents](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-get-glyph-extents)
 - [ ] Codepoints ranges
 - [ ] Mapping between font codepoints and Unicode codepoints
 - [x] Text glyphes: PangoLayoutLine (runs) > [PangoGlyphItem](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphItem-struct) (glyphs) > [PangoGlyphString](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphString-struct) (glyphs) > [PangoGlyphInfo](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphInfo) (glyph): [PangoGlyph](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyph)
-- [ ] Kerning values
+- [x] Kerning values (difference between glyph widths in font and glyph widths in rendered text, given by glyph_item.glyphs.glyphs[x].geometry.width)
 - [ ] Text position
 - [x] Font (see WeasyPrint, can be minified with hb-subset)
