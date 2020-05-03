@@ -4,7 +4,7 @@
 << /Type /FontDescriptor              % Font metadata
    /FontName /HHTMVW+LiberationSerif  % Font ID
    /FontFamily (Liberation Serif)     % Font name
-   /Flags 32                          % Flags describing font properties (serif, italic, all caps…) (always 4 or 32 in Cairo)
+   /Flags 32                          % Flags describing font properties (serif, italic, all caps…) (always 32 (Latin-only) or 4 in Cairo)
    /FontBBox [ -543 -303 1278 981 ]   % Maximum bounding box of characters
    /ItalicAngle 0                     % Angle for italic characters (always 0 in Cairo)
    /Ascent 891                        % Font ascent size
@@ -42,7 +42,7 @@ begincmap
 /CMapName /Adobe-Identity-UCS def     % Name of the mapping (always Adobe-Identity-UCS in Cairo)
 /CMapType 2 def                       % Font type (always 2 in Cairo)
 1 begincodespacerange                 % 1 range
-<00> <ff>                             % Codepoints range (0 to ff)
+<00> <ff>                             % Codepoints range (always 0 to ff (Latin-only) or ffff in Cairo)
 endcodespacerange
 4 beginbfchar                         % 4 characters
 <61> <0061>                           % Mapping between font codepoints and Unicode codepoints
@@ -117,7 +117,7 @@ Get subset font from hb_font: see [hb-subset](https://github.com/harfbuzz/harfbu
 - [x] Encoding used for codepoints (we can try without and use a /ToUnicode entry instead)
 - [x] Glyph widths in font: logical rectangle width from [pango_font_get_glyph_extents](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-get-glyph-extents)
 - [x] Codepoints ranges (first / last glyphs codepoints)
-- [ ] Mapping between font codepoints and Unicode codepoints
+- [ ] Mapping between font codepoints and Unicode codepoints (could be ignored for now, may disable text selection at least for non-Unicode glyhps)
 - [x] Text glyphes: PangoLayoutLine (runs) > [PangoGlyphItem](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphItem-struct) (glyphs) > [PangoGlyphString](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphString-struct) (glyphs) > [PangoGlyphInfo](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyphInfo) (glyph): [PangoGlyph](https://developer.gnome.org/pango/stable/pango-Glyph-Storage.html#PangoGlyph)
 - [x] Kerning values (difference between glyph width in font and glyph width in rendered text, given by GlyphItem.glyphs.glyphs[x].geometry.width)
 - [ ] Text position
