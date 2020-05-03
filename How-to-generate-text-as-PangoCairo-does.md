@@ -4,14 +4,14 @@
 << /Type /FontDescriptor              % Font metadata
    /FontName /HHTMVW+LiberationSerif  % Font ID
    /FontFamily (Liberation Serif)     % Font name
-   /Flags 32                          % Flags describing font properties (serif, italic, all caps…)
+   /Flags 32                          % Flags describing font properties (serif, italic, all caps…) (always 4 or 32 in Cairo)
    /FontBBox [ -543 -303 1278 981 ]   % Maximum bounding box of characters
-   /ItalicAngle 0                     % Angle for italic characters
+   /ItalicAngle 0                     % Angle for italic characters (always 0 in Cairo)
    /Ascent 891                        % Font ascent size
    /Descent -216                      % Font descent size
-   /CapHeight 981                     % Font caps height
-   /StemV 80                          % Dominant vertical stem thickness
-   /StemH 80                          % Dominant horizontal stem thickness
+   /CapHeight 981                     % Font caps height (always FontBBox max Y value in Cairo)
+   /StemV 80                          % Dominant vertical stem thickness (always 80 in Cairo)
+   /StemH 80                          % Dominant horizontal stem thickness (always 80 in Cairo)
    /FontFile2 15 0 R                  % PDF reference to font stream
 >>
 ```
@@ -35,12 +35,12 @@
 12 dict begin                         % ?
 begincmap
 /CIDSystemInfo                        % Character identifier font info
-<< /Registry (Adobe)                  % Registry intentifier (Always Adobe?)
-   /Ordering (UCS)                    % Character collection name (Always UCS?)
-   /Supplement 0                      % Supplement number (Always 0?)
+<< /Registry (Adobe)                  % Registry intentifier (always Adobe in Cairo)
+   /Ordering (UCS)                    % Character collection name (always UCS in Cairo)
+   /Supplement 0                      % Supplement number (always 0 in Cairo)
 >> def
-/CMapName /Adobe-Identity-UCS def     % Name of the mapping
-/CMapType 2 def                       % Font type?
+/CMapName /Adobe-Identity-UCS def     % Name of the mapping (always Adobe-Identity-UCS in Cairo)
+/CMapType 2 def                       % Font type (always 2 in Cairo)
 1 begincodespacerange                 % 1 range
 <00> <ff>                             % Codepoints range (0 to ff)
 endcodespacerange
@@ -51,7 +51,7 @@ endcodespacerange
 <20> <0020>
 endbfchar
 endcmap
-                                      % ? (Always this line?)
+                                      % ? (always this line in Cairo)
 CMapName currentdict /CMap defineresource pop
 end
 end
