@@ -114,7 +114,7 @@ Get subset font from hb_font: see [hb-subset](https://github.com/harfbuzz/harfbu
 - [x] Dominant horizontal stem thickness (always set to 80 in Cairo)
 - [x] First glyph codepoint (first from the list of glyph_item.glyphs.glyphs)
 - [x] Last glyph codepoint (last from the list of glyph_item.glyphs.glyphs)
-- [ ] Encoding used for codepoints
+- [x] Encoding used for codepoints (we can try without and use a /ToUnicode entry instead)
 - [x] Glyph widths in font: logical rectangle width from [pango_font_get_glyph_extents](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-get-glyph-extents)
 - [x] Codepoints ranges (first / last glyphs codepoints)
 - [ ] Mapping between font codepoints and Unicode codepoints
