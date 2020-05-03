@@ -105,7 +105,7 @@ Get subset font from hb_font: see [hb-subset](https://github.com/harfbuzz/harfbu
 - [ ] Font ID
 - [x] Font family name: [pango_font_describe(PangoFont)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-describe) gives a PangoFontDescription, [pango_font_description_get_family(PangoFontDescription)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-description-get-family)
 - [ ] Flags describing font properties (serif, italic, all caps…)
-- [ ] Maximum bounding box of characters
+- [x] Maximum bounding box of characters: maximum width and height of glyphs, given by GlyphInfo (see "Text glyphes" below)
 - [ ] Angle for italic characters
 - [x] Font ascent size: [pango_font_metrics_get_ascent(PangoMetrics)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-metrics-get-ascent)
 - [x] Font descent size: [pango_font_metrics_get_descent(PangoMetrics)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-metrics-get-descent)
