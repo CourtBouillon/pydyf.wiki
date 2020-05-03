@@ -101,7 +101,7 @@ Get subset font from hb_font: see [hb-subset](https://github.com/harfbuzz/harfbu
 
 ## Needed data
 
-- [ ] Font type: in Cairo can be TrueType, Type0, Type1, Type1C, Type3, CIDFontType0, CIDFontType0C, CIDFontType2 😱.
+- [ ] Font type: in Cairo can be TrueType, Type0, Type1, Type1C, Type3, CIDFontType0, CIDFontType0C, CIDFontType2 😱 (could be TrueType and OpenType for now).
 - [x] Font ID: '%s+%s' % (unique 6 uppercase letters describing font face style (in Cairo, hash containing font name + glyphs), PS font family name (approximate version can be generated from font family name + removing spaces))
 - [x] Font family name: [pango_font_describe(PangoFont)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-describe) gives a PangoFontDescription, [pango_font_description_get_family(PangoFontDescription)](https://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-description-get-family)
 - [x] Flags describing font properties (serif, italic, all caps…) (always set to 32 (Nonsymbolic) if the font contains only Latin characters, else 4 (Symbolic))
